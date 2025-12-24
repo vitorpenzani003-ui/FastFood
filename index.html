@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fast Food Style</title>
+  <link href="https://fonts.googleapis.com/css2?family=inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'inter', sans-serif; }
+    body { background: #fff; color: #111; }
+
+    header{
+      background: #ffc72c; /*giallo stile fast food */
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+     
+    header h1 { font-size: 28px; font-weight: 700; }
+
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      font-weight: 600;
+      color: #111;
+    }
+
+    .hero {
+      background: #da291c; /* rosso stile fast food*/
+      color: white;
+      padding: 80px 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+   
+    .hero img {
+      width: 100%;
+      border-radius: 20px;
+    }
+    
+    section.menu {
+      padding: 60px 40px;
+      background: #f7f7f7;
+    }
+    
+    section.menu h3 {
+      font-size: 36px;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+
+    .items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 15px;
+    }
+
+     .card h4 { margin-bottom: 10px; font-size: 20px; }
+     .card p { font-size: 14px; color: #555; }
+
+    footer {
+      background: #111;
+      color: whiter;
+      padding: 30px 40px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 800px) {
+      .hero { grid-template-columns: 1fr; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>FastFood</h1>
+
+<nav>
+      <a href="#menu">Menu</a>
+      <a href="#offerte">Offerte</a>
+      <a href="#contatti">Contatti</a>
+   </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h2>Il gusto che corre veloce</h2>
+      <p>
+        Burger soccosi, patatine croccanti
+e sapori irresistibili.
+        Ordina ora e vivi l'esperienza
+fast food definitiva.
+      </p>
+      <a href="#menu" class="btn">Scopri
+il menu</a>
+    </div>
+
+    <div>
+      <img
+src="https://images.unsplash.com/photo
+-1550547660-d9450f859349"
+           alt="Burger">
+    </div>
+   </section>
+
+   <section class="menu" id="menu">
+     <h3>I nostri preferiti<h3>
+
+     <div class="items">
+       <div class="card">
+         <img
+src="https://images.unsplash.com/photo
+-1565299624946-b28f40a0ae38" alt="Burger">
+        <h4>Burger Classico<h4>
+        <p>Il grande classico con extra
+formaggio.</p>
+      </div>
+
+      <div class="card">
+        <img
+src="https://images.unsplash.com/photo
+-1541592106381-b31e9677c0e5"
+alt="Patatine">
+        <h4>Patatine fritte<h4>
+        <p>Croccanti fuori, morbide
+dentro.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contatti">
+    <p>© 2025 FastFood - tutti i diritti
+riservati</p>
+  </footer>
+
+</body>
+</html>
+ 
+      
+   
+  
+    
